@@ -8,3 +8,32 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+
+body {
+  background: #f4f4f4 !important;
+  font-family: "Helvetica", "Arial", sans-serif;
+}
+
+h1 {
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.border-start {
+  border-left-width: 5px !important;
+  border-left-color: #dee2e6 !important;
+}
+
+.bg-light.border-warning {
+  background-color: #fffcc9 !important;
+  border-left-color: #ffeb3b !important;
+}
+
+a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
